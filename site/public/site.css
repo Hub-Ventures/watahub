@@ -533,6 +533,9 @@ h2 {
   color: var(--text-2);
   font-size: var(--fs-md);
 }
+.section-actions {
+  margin-top: 16px;
+}
 
 /* The four Meta values: one bordered strip, like the panel's stats strip, not four cards. */
 .values {
